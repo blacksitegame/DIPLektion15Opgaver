@@ -1,0 +1,24 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f8ff;
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+td {
+  border: 1px solid blue;
+  border-radius: 50px;
+  padding: 10px;
+}
+th {
+  border: 1px solid red;
+  border-radius: 50px;
+  padding: 10px;
+}
+table {
+  display: table-header-group;
+  align-items: center;
+  border-radius: 25px;
+  border-collapse: collapse;
+}

@@ -1,0 +1,7 @@
+include includes/head.pug
+
+body
+    h1= metadata.title
+    p Total earthquakes: #{metadata.count}
+
+    include includes/earthqueakTable.pug

@@ -1,0 +1,10 @@
+include includes/head.pug 
+body
+     h1 Opgave 02
+     form(method="POST" action="/users/create")
+        input(type="text" name="name" placeholder="Name" required)
+        input(type="number" name="age" placeholder="Age" required)
+        button(type="submit") Create User
+     ul 
+       each user in usersArray
+         li #{user.name} - #{user.age} years old

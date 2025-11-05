@@ -1,0 +1,16 @@
+table
+  thead
+    tr
+      td Magnitude
+      td Location
+      td Time
+      td Coordinates
+      td Depth
+  tbody
+    each quake in earthquakes
+      tr
+        td #{quake.properties.mag}
+        td #{quake.properties.place}
+        td #{new Date(quake.properties.time).toLocaleString()}
+        td #{quake.geometry.coordinates[1].toFixed(2)}°, #{quake.geometry.coordinates[0].toFixed(2)}°
+        td #{quake.geometry.coordinates[2]} km
